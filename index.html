@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Visuals | Professional Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="gallery-wrapper">
+        <header>
+            <h1>Aura <span class="accent">Visuals</span></h1>
+            <div class="filter-controls">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="nature">Nature</button>
+                <button class="filter-btn" data-filter="urban">Urban</button>
+                <button class="filter-btn" data-filter="abstract">Abstract</button>
+            </div>
+        </header>
+
+        <main class="gallery-grid" id="grid">
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800" alt="Nature">
+                <div class="item-overlay">Explore</div>
+            </div>
+            <div class="gallery-item" data-category="urban">
+                <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800" alt="Urban">
+                <div class="item-overlay">Explore</div>
+            </div>
+            <div class="gallery-item" data-category="abstract">
+                <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=800" alt="Abstract">
+                <div class="item-overlay">Explore</div>
+            </div>
+            <div class="gallery-item" data-category="nature">
+                <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800" alt="Forest">
+                <div class="item-overlay">Explore</div>
+            </div>
+        </main>
+    </div>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn">&times;</span>
+        <button class="nav-btn prev">❮</button>
+        <div class="lightbox-content-wrapper">
+            <img id="lightbox-img" src="" alt="Full View">
+            <div class="lightbox-footer">
+                <span id="counter">1 / 4</span>
+                <a id="download-btn" href="#" download>Download High-Res</a>
+            </div>
+        </div>
+        <button class="nav-btn next">❯</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
